@@ -7,7 +7,7 @@
 
 body {
   margin: 0;
-  background-color: #f7ffdc;
+  background-color: #DECEE9;
 }
 *:focus {
   outline: none;
@@ -66,7 +66,7 @@ body {
   left: 15px;
   height: 58px;
   padding: 13px 22px 10px 184px;
-  background-color: #f7ffdc;
+  background-color: #DECEE9;
   border-radius: 15px 15px 0 0;
   transition: 0.3s ease top;
   z-index: 1;
@@ -77,7 +77,7 @@ body {
 }
 
 #album-name {
-  color: #526900;
+  color: #3e2450;
   font-size: 12px;
   font-weight: bold;;
   margin: 0px -10px 0px -80px;
@@ -113,14 +113,14 @@ body {
 #track-length {
   color: transparent;
   font-size: 11px;
-  background-color: #b6c485;
+  background-color: #C8AEDB;
   border-radius: 10px;
   transition: 0.3s ease all;
 }
 
 #track-time.active #current-time,
 #track-time.active #track-length {
-  color: #b6c485;
+  color: #C8AEDB;
   background-color: transparent;
 }
 
@@ -134,7 +134,7 @@ body {
 }
 
 #seek-bar-container {
-  background-color: #b6c485;
+  background-color: #C8AEDB;
   cursor: pointer;
   width: 150px;
 }
@@ -161,7 +161,7 @@ body {
 
 #seek-time,
 #s-hover {
-  background-color: #526900;
+  background-color: #3e2450;
 }
 
 #seek-bar {
@@ -171,7 +171,7 @@ body {
   bottom: 0;
   left: 0;
   width: 0;
-  background-color: #526900;
+  background-color: #3e2450;
   transition: 0.2s ease width;
   z-index: 1;
 }
@@ -179,7 +179,7 @@ body {
 #player-content {
   position: relative;
   height: 100%;
-  background-color: #b6c485;
+  background-color: #C8AEDB;
   border-radius: 15px;
   z-index: 2;
 }
@@ -192,7 +192,7 @@ body {
   margin-left: 30px;
   transform: rotateZ(0);
   transition: 0.3s ease all;
-  box-shadow: 0 0 0 10px #b6c485;
+  box-shadow: 0 0 0 10px #C8AEDB;
   border-radius: 50%;
   overflow: hidden;
 }
@@ -303,14 +303,14 @@ body {
   width: 15px;
   height: 15px;
   padding: 15px;
-  background-color: #b6c485;
+  background-color: #C8AEDB;
   border-radius: 6px;
   cursor: pointer;
 }
 
 .button i {
   display: block;
-  color: #526900;
+  color: #3e2450;
   font-size: 18px;
   text-align: center;
   line-height: 1;
@@ -322,7 +322,7 @@ body {
 }
 
 .button:hover {
-  background-color: #829345;
+  background-color: #884FB0;
 }
 
 .button:hover i {
